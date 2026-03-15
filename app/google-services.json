@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "168130725781",
+    "project_id": "kidi-854f5",
+    "storage_bucket": "kidi-854f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168130725781:android:2a088fc061927aa9ee189c",
+        "android_client_info": {
+          "package_name": "com.example.kidiv1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "168130725781-p8uh2jc410s97rci2mbr544qlovv9q75.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kidiv1",
+            "certificate_hash": "f9977bd8adf1bcd94889e2a8e0878df309f742c6"
+          }
+        },
+        {
+          "client_id": "168130725781-e3pk79h18e8gnmcf31lb9jrtfrn5ls75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrwf10QcTU9yspOMSs8W_USmLrHxDgT9U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "168130725781-e3pk79h18e8gnmcf31lb9jrtfrn5ls75.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
